@@ -31,5 +31,8 @@ cd genai-intel-aggregator
 python genai-intel-aggregator.py
 ```
 
+<img width="941" height="548" alt="image" src="https://github.com/user-attachments/assets/16e08989-1056-4782-9dc6-0289cc0252d0" />
+
+
 ⚠️ Disclaimer
 This tool is designed for educational purposes, authorized security assessments, and research. Use it only on systems you have explicit permission to test. The authors are not responsible for any misuse of this tool.
