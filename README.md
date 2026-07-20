@@ -26,7 +26,7 @@ pip install rich duckduckgo-search
 Clone the repository and run the tool directly from your terminal:
 
 ```bash
-git clone [https://github.com/yourusername/genai-intel-aggregator.git](https://github.com/yourusername/genai-intel-aggregator.git)
+git clone https://github.com/SecurityBong/GenAi-Intel-Aggregator.git
 cd genai-intel-aggregator
 python genai-intel-aggregator.py
 ```
